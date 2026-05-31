@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D3 Modular Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>D3.js Direct DOM Manipulation Dashboard</h1>
+        <p>Low-level SVG rendering with modular components</p>
+    </header>
+    <div class="controls">
+        <button id="updateBtn">Randomize Data & Transition</button>
+    </div>
+    <div class="dashboard">
+        <div class="card">
+            <h2>Categorical Distribution</h2>
+            <div id="bar-chart"></div>
+        </div>
+        <div class="card">
+            <h2>Time Series Trend</h2>
+            <div id="line-chart"></div>
+        </div>
+    </div>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
